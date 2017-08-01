@@ -24,8 +24,28 @@ codis | 3 codis-servers running
 cerberus | 3 redis-servers running in Redis Cluster
 
 # Single thread SET/GET benchmark
-## redis-benchmark
 
- $ redis-benchmark -p xxx -t set,get -r 3000 -n 1000000 -d xxx
+## Command
+
+    $ redis-benchmark -p xxx -t set,get -r 3000 -n 1000000 -d xxx
 
 ## Result
+![image](http://s2.sinaimg.cn/large/0019Ct0zzy7d5HMJZ4J11&690)
+
+# Single thread PIPELINE SET/GET benchmark
+
+## Command
+
+    $ redis-benchmark -p xxx -t set,get -r 3000 -n 5000000 -P 20 -d xxx
+
+## Result
+![image](http://s14.sinaimg.cn/large/0019Ct0zzy7d5HMJ6wZ0d&690)
+
+# 2 threads PIPELINE SET/GET benchmark
+
+## Command
+
+    $ redis-benchmark -p xxx -t set,get -r 3000 -n 10000000 -P 20 -d xxx
+
+## Result
+![image](http://s4.sinaimg.cn/large/0019Ct0zzy7d5HMIXEnb3&690)
