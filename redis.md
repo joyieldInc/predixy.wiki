@@ -1,1 +1,0 @@
-[redis-sentinel高可用](https://github.com/joyieldInc/predixy/wiki/%E5%88%A9%E7%94%A8redis-sentinel%E5%AE%9E%E7%8E%B0redis%E4%B8%BB%E4%BB%8E%E9%AB%98%E5%8F%AF%E7%94%A8%E8%AE%BE%E8%AE%A1%E6%96%B9%E6%A1%88%E5%AF%B9%E6%AF%94)
