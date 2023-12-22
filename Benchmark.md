@@ -33,7 +33,7 @@ corvus | 3 redis-servers running in Redis Cluster
     $ redis-benchmark -p xxx -t set,get -r 3000 -n 1000000 -d xxx
 
 ## Result
-![image](https://github.com/joyieldInc/predixy/blob/master/doc/bench/1.0.1/st_set_get.png)
+![image](https://raw.githubusercontent.com/joyieldInc/predixy/master/doc/bench/1.0.1/st_set_get.png)
 
 # Single thread PIPELINE SET/GET benchmark
 
@@ -42,7 +42,7 @@ corvus | 3 redis-servers running in Redis Cluster
     $ redis-benchmark -p xxx -t set,get -r 3000 -n 5000000 -P 20 -d xxx
 
 ## Result
-![image](https://github.com/joyieldInc/predixy/blob/master/doc/bench/1.0.1/st_pipeline_set_get.png)
+![image](https://raw.githubusercontent.com/joyieldInc/predixy/master/doc/bench/1.0.1/st_pipeline_set_get.png)
 redis-benchmark limit the result when datasize >= 2048 for predixy/twemproxy/corvus in get command
 
 # 2 threads PIPELINE SET/GET benchmark
@@ -52,5 +52,5 @@ redis-benchmark limit the result when datasize >= 2048 for predixy/twemproxy/cor
     $ redis-benchmark -p xxx -t set,get -r 3000 -n 10000000 -P 20 -d xxx
 
 ## Result
-![image](https://github.com/joyieldInc/predixy/blob/master/doc/bench/1.0.1/mt_pipeline_set_get.png)
+![image](https://raw.githubusercontent.com/joyieldInc/predixy/master/doc/bench/1.0.1/mt_pipeline_set_get.png)
 redis-benchmark limit the result when datasize >= 1024 for predixy in get command
